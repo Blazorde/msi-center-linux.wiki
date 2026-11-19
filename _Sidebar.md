@@ -30,6 +30,9 @@
   - [0011 — App GTK : D-Bus sur un thread tokio, style « Liquid Glass » sans sous-classe, rendu hors dGPU](ADR-0011)
   - [0012 — Profils de ventilation (Silencieux, Auto, Équilibré, Turbo, Personnalisé)](ADR-0012)
   - [0013 — Courbe à paliers du ventilo CPU (autant de paliers que souhaité)](ADR-0013)
+  - [0014 — Limites de puissance CPU (RAPL PL1 / PL2) par profil](ADR-0014)
+  - [0015 — S4 ignore les rafales PL2, Cooler Boost se coupe tout seul](ADR-0015)
+  - [0016 — Bibliothèque de courbes : autant de courbes nommées que souhaité](ADR-0016)
 
 **👩‍💻 Développement**
 - [Environnement de dev](Environnement-de-dev)

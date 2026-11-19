@@ -18,3 +18,6 @@ Un ADR accepté n'est pas modifié : on en crée un nouveau qui le remplace (`Su
 | [0011](ADR-0011) | App GTK : D-Bus sur un thread tokio, verre dépoli simulé sans sous-classe, rendu hors dGPU | Proposé |
 | [0012](ADR-0012) | Profils de ventilation : Auto persisté, choix retenu par profil, `SetFanCurve` = Personnalisé | Proposé |
 | [0013](ADR-0013) | Courbe à paliers du ventilo CPU : autant de paliers que souhaité, retombée propre à chaque palier, piloté en direct | Proposé |
+| [0014](ADR-0014) | Limites de puissance CPU (RAPL PL1/PL2) par profil, jamais au-dessus du firmware | Proposé |
+| [0016](ADR-0016) | Bibliothèque de courbes : autant de courbes nommées que souhaité, appliquées en Personnalisé | Accepté |
+| [0015](ADR-0015) | S4 ignore les rafales PL2 (10 s à ≥ 95 °C ou 2 lectures à ≥ 100 °C), Cooler Boost non forcé coupé après 30 s sous 75 °C | Accepté |
